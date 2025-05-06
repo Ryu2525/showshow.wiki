@@ -17,3 +17,8 @@
 ![image](https://github.com/user-attachments/assets/2c9082f0-8da9-40d5-98e2-edb1a6fbe460)
 ![image](https://github.com/user-attachments/assets/d7d53f79-98b7-47ee-8ade-6461801a5461)
 
+# Segunda etapa
+![image](https://github.com/user-attachments/assets/3dd6575c-1a3d-4874-9087-89282af0205a)
+![image](https://github.com/user-attachments/assets/46470148-3a9a-4bed-9f33-b5330ca3c11e)
+![image](https://github.com/user-attachments/assets/ecf0467e-a006-4e75-bf5e-5dc18e3f137e)
+
